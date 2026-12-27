@@ -20,6 +20,11 @@ Do not commit private Ed25519 signing keys to Git.
 
 The three catalogs publish `99` signed listings (Snapshot `v5`) from `60` first-party `Apache-2.0` artifacts (`11` themes, `23` skills, `13` Cedar policy packs, `13` smoke eval suites).
 
+## Deprecation and Staging Policy
+
+* **`themes/nalanda`:** Keep `themes/nalanda` `yanked`-only (never hard-delete) when retiring it in favor of `themes/patra`.
+* **`mandrh.json`:** Defer `mandrh.json` and live `mandrh` taps until post-`MN-1` provisioning (`snapshot_version` stays at `5` during this consolidation wave).
+
 ## Seeded Artifacts
 
 | ID | Class | Delegated Key ID | Path |
