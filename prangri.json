@@ -200,7 +200,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/prangri.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/prangri.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -225,7 +225,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-display-ir.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/prangri-display-ir.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -250,7 +250,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/airgap-default.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -275,7 +275,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-ir-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/prangri-ir-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }
@@ -300,7 +300,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/contrast.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/contrast.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -325,7 +325,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/shunya.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/shunya.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -350,7 +350,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-cvd-proof.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/prangri-cvd-proof.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -375,7 +375,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-strangler-seam.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/prangri-strangler-seam.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -400,7 +400,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/strict-wasm-sandbox.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/strict-wasm-sandbox.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -425,7 +425,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/signed-only-ci.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/signed-only-ci.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -450,7 +450,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/trinity-multitap-sync.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/trinity-multitap-sync.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -475,7 +475,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-motion-budget.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/prangri-motion-budget.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -500,7 +500,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/kiosk-readonly.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/kiosk-readonly.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -525,7 +525,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/trinity-tap-pin.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/trinity-tap-pin.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -550,7 +550,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-a11y-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/prangri-a11y-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }
@@ -575,7 +575,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/sandhya.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/sandhya.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -600,7 +600,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/nalanda.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/nalanda.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -625,7 +625,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-focus-keyboard.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/prangri-focus-keyboard.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -650,7 +650,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/cedar-policy-audit.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/cedar-policy-audit.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -675,7 +675,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/zero-egress-build.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/zero-egress-build.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -700,7 +700,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/display-ir-no-script.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/display-ir-no-script.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -725,7 +725,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-focus-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/prangri-focus-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }
@@ -750,7 +750,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/tuf-key-rotation.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/tuf-key-rotation.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -775,7 +775,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/sbom-spdx-algebra.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/sbom-spdx-algebra.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -800,7 +800,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/prangri-font-budget.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/prangri-font-budget.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -825,7 +825,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/tuf-rollback-guard.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/tuf-rollback-guard.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -850,7 +850,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/spdx-permissive-only.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/spdx-permissive-only.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -875,7 +875,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/prangri-motion-reduced.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/prangri-motion-reduced.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -900,7 +900,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/prangri-font-budget-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/prangri-font-budget-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

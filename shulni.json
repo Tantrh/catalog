@@ -195,7 +195,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/shulni.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/shulni.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -220,7 +220,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-c11-audit.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/shulni-c11-audit.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -245,7 +245,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/airgap-default.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/airgap-default.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -270,7 +270,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-c11-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/shulni-c11-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }
@@ -295,7 +295,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/contrast.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/contrast.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -320,7 +320,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/shunya.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/shunya.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -345,7 +345,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-effect-audit.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/shulni-effect-audit.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -370,7 +370,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-wasi-sandbox.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/shulni-wasi-sandbox.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -395,7 +395,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/strict-wasm-sandbox.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/strict-wasm-sandbox.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -420,7 +420,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/signed-only-ci.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/signed-only-ci.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -445,7 +445,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/trinity-multitap-sync.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/trinity-multitap-sync.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -470,7 +470,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-ownership-audit.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/shulni-ownership-audit.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -495,7 +495,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/trinity-tap-pin.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/trinity-tap-pin.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -520,7 +520,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-effect-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/shulni-effect-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }
@@ -545,7 +545,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/aranya.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/aranya.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -570,7 +570,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/themes/yantra.toml",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/themes/yantra.toml",
           "commit_oid": null,
           "provider": "github"
         }
@@ -595,7 +595,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-abi-boundary.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/shulni-abi-boundary.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -620,7 +620,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/cedar-policy-audit.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/cedar-policy-audit.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -645,7 +645,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/mcp-readonly-tools.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/mcp-readonly-tools.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -670,7 +670,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/zero-egress-build.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/zero-egress-build.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -695,7 +695,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-abi-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/shulni-abi-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }
@@ -720,7 +720,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/tuf-key-rotation.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/tuf-key-rotation.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -745,7 +745,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/sbom-spdx-algebra.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/sbom-spdx-algebra.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -770,7 +770,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/skills/shulni-arena-budget.md",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/skills/shulni-arena-budget.md",
           "commit_oid": null,
           "provider": "github"
         }
@@ -795,7 +795,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/tuf-rollback-guard.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/tuf-rollback-guard.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -820,7 +820,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/spdx-permissive-only.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/spdx-permissive-only.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -845,7 +845,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/policies-cedar/shulni-no-ambient-io.cedar",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/policies-cedar/shulni-no-ambient-io.cedar",
           "commit_oid": null,
           "provider": "github"
         }
@@ -870,7 +870,7 @@
           "provider": "r2"
         },
         {
-          "url": "https://raw.githubusercontent.com/SharbhDev/catalog/main/evals-smoke/shulni-arena-smoke.json",
+          "url": "https://raw.githubusercontent.com/Tantrh/catalog/main/evals-smoke/shulni-arena-smoke.json",
           "commit_oid": null,
           "provider": "github"
         }

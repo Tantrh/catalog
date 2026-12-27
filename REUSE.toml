@@ -2,7 +2,7 @@
 version = 1
 SPDX-PackageName = "sharbh-catalog"
 SPDX-PackageSupplier = "Sarvex Jatasra <sarvex.jatasra@gmail.com>"
-SPDX-PackageDownloadLocation = "https://github.com/SharbhDev/catalog"
+SPDX-PackageDownloadLocation = "https://github.com/Tantrh/catalog"
 
 [[annotations]]
 path = [

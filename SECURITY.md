@@ -12,7 +12,7 @@ Sharbh Catalog is at version `0.0.1`. Security reports apply to `0.0.1` and `mai
 
 Do not open a public issue for a security vulnerability. Use one of these private channels:
 
-* **GitHub Security Advisories:** Submit a private report at `https://github.com/SharbhDev/catalog/security/advisories/new`.
+* **GitHub Security Advisories:** Submit a private report at `https://github.com/Tantrh/catalog/security/advisories/new`.
 * **Maintainer email:** Send details to `sarvex.jatasra@gmail.com` with subject `[SECURITY] Sharbh Catalog`.
 
 Include these details in your report:

@@ -1,4 +1,4 @@
-# Sharbh Catalog (`SharbhDev/catalog`)
+# Sharbh Catalog (`Tantrh/catalog`)
 
 * **Author:** Sarvex ☠ Jatasra (`sarvex.jatasra@gmail.com`)
 * **Version:** `0.0.1`
@@ -7,7 +7,7 @@
 
 ## Overview
 
-`SharbhDev/catalog` stores canonical Trinity catalog files and first-party `Apache-2.0` artifacts for Sharbh Hub (`https://github.com/SharbhDev/hub`).
+`Tantrh/catalog` stores canonical Trinity catalog files and first-party `Apache-2.0` artifacts for Sharbh Hub (`https://github.com/Tantrh/hub`).
 Do not commit private Ed25519 signing keys to Git.
 
 ## Trinity Catalog Files
@@ -102,8 +102,8 @@ Each artifact class uses a separate `TUF` Targets delegation key:
 
 ## Automated Hub Sync
 
-`SharbhDev/hub` runs `.github/workflows/pages.yml` every six hours (`cron: "17 */6 * * *"`) to rebuild and deploy all eight Trinity origins from `SharbhDev/catalog`.
-Set either repo secret `HUB_DISPATCH_TOKEN` or `SharbhDev` org secret `TRINITY_DISPATCH_TOKEN` (`Contents: Read and write` on `SharbhDev/hub`) to trigger immediate `catalog-updated` dispatch on push.
+`Tantrh/hub` runs `.github/workflows/pages.yml` every six hours (`cron: "17 */6 * * *"`) to rebuild and deploy all eight Trinity origins from `Tantrh/catalog`.
+Set either repo secret `HUB_DISPATCH_TOKEN` or `Tantrh` org secret `TRINITY_DISPATCH_TOKEN` (`Contents: Read and write` on `Tantrh/hub`) to trigger immediate `catalog-updated` dispatch on push.
 
 ## Local Verification with `srx-hub`
 
